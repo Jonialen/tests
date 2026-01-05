@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587036331214",
+    "project_id": "revi-pos",
+    "storage_bucket": "revi-pos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587036331214:android:0481e492e40a7a2401949f",
+        "android_client_info": {
+          "package_name": "com.reviguatemala.pos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeo8a2Sle1Uup8AXA4lx-jyIMonqmfbTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
